@@ -1,14 +1,14 @@
-FROM entando/entando-k8s-operator-common:7.3.0
+FROM villanova/villanova-k8s-operator-common:7.3.0
 ARG VERSION
-LABEL name="Entando K8S App Controller" \
-      vendor="Entando" \
+LABEL name="Villanova K8S App Controller" \
+      vendor="Villanova" \
       version="v${VERSION}" \
-      release="7.3" \
-      summary="This container processes the EntandoApp custom resource and deploys the specified Entando App Engine Docker image." \
-      description="This is a run-to-completion container. It processes new EntandoApp Custom \
-                   Resources and deploys an instance of the specified Entando App Engine Docker image \
-                   to your cluster. This Entando App Engine will be  configured to use a previously installed Keycloak Server. \
-                   Subsequent executions of this container against the same EntandoApp will patch the existing \
+      release="0.9" \
+      summary="This container processes the VillanovaApp custom resource and deploys the specified Villanova App Engine Docker image." \
+      description="This is a run-to-completion container. It processes new VillanovaApp Custom \
+                   Resources and deploys an instance of the specified Villanova App Engine Docker image \
+                   to your cluster. This Villanova App Engine will be  configured to use a previously installed Keycloak Server. \
+                   Subsequent executions of this container against the same VillanovaApp will patch the existing \
                    deployment resources"
 ENV JAVA_OPTIONS="-Djava.util.logging.manager=org.jboss.logmanager.LogManager"
 COPY target/quarkus-app/lib/main/*.jar /deployments/lib/main/

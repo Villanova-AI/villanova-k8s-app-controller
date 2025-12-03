@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   ~
-  ~ Copyright 2015-Present Entando Inc. (http://www.entando.com) All rights reserved.
+  ~ Copyright 2015-Present Villanova Inc. (http://www.villanova.com) All rights reserved.
   ~
   ~ This library is free software; you can redistribute it and/or modify it under
   ~ the terms of the GNU Lesser General Public License as published by the Free
@@ -19,17 +19,17 @@
         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>org.entando</groupId>
-        <artifactId>entando-quarkus-parent</artifactId>
+        <groupId>ai.villanova</groupId>
+        <artifactId>villanova-quarkus-parent</artifactId>
         <version>7.3.0</version>
         <relativePath/>
     </parent>
     <version>7.3.0</version>
-    <artifactId>entando-k8s-app-controller</artifactId>
-    <name>Entando K8S Controller for Entando App Deployments</name>
-    <description>Entando's K8S Controller for Entando App Deployments</description>
+    <artifactId>villanova-k8s-app-controller</artifactId>
+    <name>Villanova K8S Controller for Villanova App Deployments</name>
+    <description>Villanova's K8S Controller for Villanova App Deployments</description>
     <inceptionYear>2019</inceptionYear>
-    <url>https://central.entando.com</url>
+    <url>https://villanova.com</url>
 
     <licenses>
         <license>
@@ -39,8 +39,8 @@
         </license>
     </licenses>
     <organization>
-        <name>Entando Inc.</name>
-        <url>http://www.entando.com/</url>
+        <name>Villanova Spa</name>
+        <url>http://www.villanova.ai/</url>
     </organization>
     <repositories>
         <repository>
@@ -62,9 +62,9 @@
         <tag>HEAD</tag>
     </scm>
     <properties>
-        <github.organization>entando-k8s</github.organization>
+        <github.organization>Villanova-AI</github.organization>
         <sonar.projectKey>${github.organization}_${project.artifactId}</sonar.projectKey>
-        <entando-k8s-operator-common.version>7.3.0</entando-k8s-operator-common.version>
+        <villanova-k8s-operator-common.version>7.3.0</villanova-k8s-operator-common.version>
         <skipLicenseDownload>true</skipLicenseDownload>
         <preDeploymentTestGroups>in-process</preDeploymentTestGroups>
         <postDeploymentTestGroups>smoke</postDeploymentTestGroups>
@@ -78,8 +78,8 @@
     <dependencies>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>entando-k8s-operator-common</artifactId>
-            <version>${entando-k8s-operator-common.version}</version>
+            <artifactId>villanova-k8s-operator-common</artifactId>
+            <version>${villanova-k8s-operator-common.version}</version>
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
@@ -144,8 +144,8 @@
         </dependency>
         <dependency>
             <groupId>${project.groupId}</groupId>
-            <artifactId>entando-k8s-operator-common</artifactId>
-            <version>${entando-k8s-operator-common.version}</version>
+            <artifactId>villanova-k8s-operator-common</artifactId>
+            <version>${villanova-k8s-operator-common.version}</version>
             <scope>test</scope>
             <type>test-jar</type>
             <classifier>tests</classifier>
